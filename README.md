@@ -26,3 +26,11 @@ Compile the Java code in the java-multicast directory: ```javac *.java```.
 Run the receiver (with an optional port and optional multicast address - defaults to 4446 and 230.0.0.0): ```java Receiver```.
 
 Run the sender (with an optional port and optional multicast address - defaults as above): ```java Sender```.
+
+## Python
+
+Run the receiver (with an optional port and optional multicast address - defaults to 4446 and 230.0.0.0): ```python Receiver.py```.
+
+Run the sender (with an optional port and optional multicast address - defaults as above): ```python Sender.py```.
+
+Run both scripts from the python-multicast directory. The receiver listens until stopped with Ctrl+C.
